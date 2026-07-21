@@ -1,0 +1,1 @@
+# Captura-de-hor-rio-com-imagem-correspondente-ao-turno-do-dia
