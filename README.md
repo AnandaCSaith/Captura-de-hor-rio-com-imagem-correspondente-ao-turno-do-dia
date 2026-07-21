@@ -1,1 +1,1 @@
-# Captura-de-hor-rio-com-imagem-correspondente-ao-turno-do-dia
+Elaboração de atividade da matéria de Back-End I na qual imprime uma imagem correspondente de acordo com o horário do turno que a pessoa acessar, por meio de comando de condição de captura de horário.
